@@ -22,7 +22,10 @@ const CaraPemesanan = () => {
                                 </h3>
                                 <p className="mt-2 text-sm text-coklat_tua leading-relaxed">
                                     Cara paling mudah adalah menghubungi langsung via WhatsApp di{" "}
-                                    <span className="font-semibold">+62 821-3248-7131</span>. Anda
+                                    <a href="https://wa.me/6285732225227"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    ><span className="font-semibold">+62-857-3222-5227</span></a>. Anda
                                     bisa menanyakan ketersediaan kamar sekaligus melakukan
                                     reservasi dengan cepat dan mudah.
                                 </p>
@@ -100,7 +103,10 @@ const CaraPemesanan = () => {
                             </h4>
                             <ul className="text-sm text-coklat_tua space-y-2">
                                 <li>📍 Lokasi: Sumberrejo, Kec. Banyuwangi</li>
-                                <li>📞 WA: +62 821-3248-7131</li>
+                                <li><a href="https://wa.me/6285732225227"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >📞 WA: +62-857-3222-5227</a></li>
                                 <li>⏰ Check-in: 14:00 | Check-out: 12:00</li>
                                 <li>💵 Harga mulai: Rp500.000/malam</li>
                             </ul>

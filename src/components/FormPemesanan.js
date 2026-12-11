@@ -24,7 +24,7 @@ const FormPemesanan = ({ setShowPopup }) => {
     e.preventDefault();
 
     const whatsappMessage = ` Halo, saya ${nama},  mau menanyakan ketersediaan homestay untuk :\n Dewasa: ${dewasa}\n Anak-anak: ${anak}\n Pada Tanggal : ${formattedDate}\n Apakah bisa diinformasikan detail fasilitas dan harganya?`;
-    const url = `https://wa.me/6282132487131?text=${encodeURIComponent(
+    const url = `https://wa.me/6285732225227?text=${encodeURIComponent(
       whatsappMessage
     )}`;
 

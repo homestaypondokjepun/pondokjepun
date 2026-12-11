@@ -12,7 +12,7 @@ const ContactForm = () => {
     e.preventDefault();
 
     const whatsappMessage = `Halo, saya: ${nama}\nEmail: ${email}\nPesan: ${pesan}`;
-    const url = `https://wa.me/6282132487131?text=${encodeURIComponent(
+    const url = `https://wa.me/6285732225227?text=${encodeURIComponent(
       whatsappMessage
     )}`;
     window.open(url, "_blank");
@@ -48,7 +48,7 @@ const ContactForm = () => {
           <section className=" mt-5  p-2">
             <section className=" p-2">
               <a
-                href="tel:+6282132487131"
+                href="tel:+6285732225227"
                 className="cursor-pointer flex gap-5 hover:text-coklat_muda hover:fill-coklat_muda"
               >
                 <section className="w-[25px] content-center ml-4">
@@ -61,14 +61,14 @@ const ContactForm = () => {
                   </svg>
                 </section>
                 <section className="teramo md:text-[20px] text-[18px] text-coklat_tua">
-                  <p>082132487131</p>
+                  <p>085732225227</p>
                 </section>
               </a>
             </section>
 
             <section className=" p-2">
               <a
-                href="https://wa.me/6282132487131"
+                href="https://wa.me/6285732225227"
                 target="_blank"
                 className="cursor-pointer flex gap-5 hover:text-coklat_muda hover:fill-coklat_muda"
               >
